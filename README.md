@@ -3,17 +3,10 @@
 A production-ready spam detection web application extending the research paper:
 
 > *"Machine Learning-Based Email Spam Detection: Accuracy, Overfitting and Robustness Analysis"*
-> Published in EJASET, Volume 3, Issue 6, 2025
-> 👉 **[https://doi.org/10.59324/ejaset.2025.3(6).06](https://doi.org/10.59324/ejaset.2025.3(6).06)**
-> Built by **Ghulam Muhayyudin** — Computer Science Undergraduate Researcher
-
----
 
 ## 🚀 Live Demo
-👉 **[https://email-spam-detector-1003.streamlit.app](https://email-spam-detector-1003.streamlit.app)**
 
----
-
+---https://ashwani-emailspamdetector.streamlit.app/
 ## 🧠 About This Project
 
 This system classifies emails as **spam** or **ham (legitimate)** using:
@@ -22,7 +15,6 @@ This system classifies emails as **spam** or **ham (legitimate)** using:
 - **Logistic Regression CV** — Strong alternative (Accuracy: 97.84%, F1: 97.73%)
 - **Tesseract OCR** — Detects text hidden inside image attachments (multimodal spam)
 
----
 
 ## 📊 Model Performance (Actual Training Results)
 
@@ -33,8 +25,6 @@ This system classifies emails as **spam** or **ham (legitimate)** using:
 
 > ★ Best model on this dataset by all metrics.
 > Both models trained on 70/30 stratified split with 5-fold cross-validation.
-
----
 
 ## 🗂️ Project Structure
 
@@ -66,24 +56,9 @@ Email-Spam-Detector/
 |---|---|---|---|
 | ✅ **GitHub (included)** | **5,572 emails** | UCI SMS Spam Collection | Auto-downloaded on first app launch |
 | 📦 **Full Dataset** | **Large-scale** | Original research dataset | For full replication of paper results |
-
 **⬇️ Download Full Dataset:**
 
 👉 **[https://drive.google.com/file/d/1THnJXB7qnWkphDIc9z0L2TgMGX240XY1/view?usp=sharing](https://drive.google.com/file/d/1THnJXB7qnWkphDIc9z0L2TgMGX240XY1/view?usp=sharing)**
-
-
-```
-
-
-
-## ⚙️ How to Run Locally
-
-### 1. Clone the repository
-```bash
-git clone https://github.com/ghulammuhayyudin1003/Email-Spam-Detector.git
-cd Email-Spam-Detector
-```
-
 ### 2. Install dependencies
 ```bash
 pip install -r requirements.txt
@@ -108,10 +83,6 @@ Open `http://localhost:8501` in your browser.
 ---
 
 ## 🌐 Deployment
-
-✅ **Live on Streamlit Community Cloud (free)**
-🔗 https://email-spam-detector-1003.streamlit.app
-
 - `requirements.txt` → auto pip installs all Python packages
 - `packages.txt` → auto installs `tesseract-ocr` system binary
 - Dataset auto-downloads on first launch (UCI SMS Spam Collection)
@@ -127,7 +98,6 @@ This project is the practical implementation of the paper's key findings:
 - **Why Logistic Regression CV?** Built-in cross-validated regularisation eliminates manual hyperparameter tuning. Strong alternative to Random Forest with 97.84% accuracy.
 - **Why TF-IDF over word embeddings?** The paper confirmed TF-IDF achieves near-identical accuracy to more complex representations on this domain, with far lower inference cost.
 
----
 
 ## 🛠️ Tech Stack
 
@@ -141,11 +111,3 @@ This project is the practical implementation of the paper's key findings:
 | joblib | Model serialisation |
 | pandas | Data handling |
 
----
-
-## 👤 Author
-
-**Ghulam Muhayyu Din**
-Computer Science Undergraduate
-GitHub: [@ghulammuhayyudin1003](https://github.com/ghulammuhayyudin1003)
-Google Scholar: (https://scholar.google.com/citations?user=2H5SwVkAAAAJ&hl=en&authuser=2&oi=ao)
